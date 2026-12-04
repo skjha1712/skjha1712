@@ -1,5 +1,5 @@
 # 💫 About Me:
-🏓 Pickleball Player: You enjoy playing pickleball, which shows your interest in sports, teamwork, and competition.<br><br><br><br>🎧 Part-Time DJ: You work as a DJ part-time, which shows your interest in music, entertainment, and creating a vibe.<br><br><br><br>💻 Tech Enthusiast: You explore programming, electronics, AI, and innovative project ideas.<br><br><br><br>🚀 Creative Thinker: You enjoy coming up with ideas, building projects, and presenting them confidently.<br><br><br><br>🎤 Good Communicator: You like preparing pitches and explaining ideas to judges and audiences
+🏓 Pickleball Player: I enjoy playing pickleball, which shows your interest in sports, teamwork, and competition.<br><br><br><br>🎧 Part-Time DJ: I work as a DJ part-time, which shows your interest in music, entertainment, and creating a vibe.<br><br><br><br>💻 Tech Enthusiast: I explore programming, electronics, AI, and innovative project ideas.<br><br><br><br>🚀 Creative Thinker: I enjoy coming up with ideas, building projects, and presenting them confidently.<br><br><br><br>🎤 Good Communicator: I like preparing pitches and explaining ideas to judges and audiences
 
 
 ## 🌐 Socials:
